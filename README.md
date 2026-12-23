@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm SpottedKiwi37 💻
 
-<!--
-**SpottedKiwi37/SpottedKiwi37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · C#
 
-Here are some ideas to get you started:
+- Enjoys meditation and notebooks
+- Happiest with a coffee and a blank page
+- `Scala`
+- `Kotlin`
+- `JavaScript & Node.js`
+- `Python & Flask`
+- `Swift`
+- `SQL & PostgreSQL`
+- `C & Linux`
+- 📍 Based in Jeddah
+- 💬 Ask me about CLI design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Always happy to talk shop._
